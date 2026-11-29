@@ -386,82 +386,58 @@ const satyam: SoftwareEngineer = {
 ## <img src="public/assets/img2.png" width="22" height="22" align="center" /> WakaTime & Dev Metrics
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-102%20hrs%2024%20mins-000000?style=flat&labelColor=181717)
+**🐱 My GitHub Data** 
 
-**My GitHub Data** 
-
-> 1.3 MB Used in GitHub's Storage 
+> 📦 1.5 MB Used in GitHub's Storage 
  > 
-> 11,228 Contributions in the Year 2026
+> 🏆 15,482 Contributions in the Year 2026
  > 
-> Not Opted to Hire
+> 🚫 Not Opted to Hire
  > 
-> 155 Public Repositories 
+> 📜 170 Public Repositories 
  > 
-> 4 Private Repositories 
+> 🔑 5 Private Repositories 
  > 
-**Early Schedule** 
+📊 **This Week I Spent My Time On** 
 
 ```text
-Morning                   1190 commits        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
-Daytime                   60382 commits       ███████████████████████░░   93.43 % 
-Evening                   1005 commits        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
-Night                     2052 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.18 % 
-```
-**Most Productive on Friday** 
+🕑︎ Time Zone: Asia/Kolkata
 
-```text
-Monday                   526 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
-Tuesday                  666 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.03 % 
-Wednesday                2203 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
-Thursday                 1322 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.05 % 
-Friday                   55417 commits       █████████████████████░░░░   85.75 % 
-Saturday                 3675 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.69 % 
-Sunday                   820 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.27 % 
-```
+💬 Programming Languages: 
+Markdown                 2 hrs 18 mins       █████████░░░░░░░░░░░░░░░░   36.06 % 
+Other                    2 hrs 4 mins        ████████░░░░░░░░░░░░░░░░░   32.43 % 
+TypeScript               46 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.05 % 
+YAML                     35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
+JavaScript               30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.02 % 
 
+🔥 Editors: 
+Antigravity Desktop      4 hrs 38 mins       ██████████████████░░░░░░░   72.74 % 
+Antigravity IDE          1 hr 44 mins        ███████░░░░░░░░░░░░░░░░░░   27.26 % 
 
-**This Week I Spent My Time On** 
+🐱‍💻 Projects: 
+WorkSphere               5 hrs 53 mins       ███████████████████████░░   92.23 % 
+Unknown Project          21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.60 % 
+CDS                      5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
+WMC                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
 
-```text
-Time Zone: Asia/Kolkata
-
-Programming Languages: 
-Other                    39 mins             ████████░░░░░░░░░░░░░░░░░   32.14 % 
-Python                   32 mins             ███████░░░░░░░░░░░░░░░░░░   26.38 % 
-Go                       31 mins             ███████░░░░░░░░░░░░░░░░░░   26.10 % 
-Text                     8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.59 % 
-JSON                     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 % 
-
-Editors: 
-Antigravity IDE          1 hr 8 mins         ██████████████░░░░░░░░░░░   56.07 % 
-Antigravity Desktop      53 mins             ███████████░░░░░░░░░░░░░░   43.93 % 
-
-Projects: 
-STATS PRAC DATASETS      45 mins             █████████░░░░░░░░░░░░░░░░   37.58 % 
-opentelemetry-go-compile-30 mins             ██████░░░░░░░░░░░░░░░░░░░   25.26 % 
-Unknown Project          29 mins             ██████░░░░░░░░░░░░░░░░░░░   23.89 % 
-WorkSphere               13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.44 % 
-scratch                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
-
-Operating System: 
-Windows                  2 hrs 1 min         █████████████████████████   100.00 % 
+💻 Operating System: 
+Windows                  6 hrs 23 mins       █████████████████████████   100.00 % 
 ```
 
-**Repositories by Language** 
+**I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               7 repos             ████████░░░░░░░░░░░░░░░░░   33.33 % 
-Python                   5 repos             ██████░░░░░░░░░░░░░░░░░░░   23.81 % 
-Jupyter Notebook         3 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
-HTML                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
-JavaScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
+TypeScript               6 repos             ████████░░░░░░░░░░░░░░░░░   30.00 % 
+Python                   5 repos             ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
+Jupyter Notebook         3 repos             ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
+HTML                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
+JavaScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
 ```
 
 
 
 
- Last Updated on 31/10/2026 22:00:21 UTC
+ Last Updated on 29/11/2026 17:02:13 UTC
 <!--END_SECTION:waka-->
 
 ---
