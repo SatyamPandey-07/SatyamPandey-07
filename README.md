@@ -386,17 +386,17 @@ const satyam: SoftwareEngineer = {
 ## <img src="public/assets/img2.png" width="22" height="22" align="center" /> WakaTime & Dev Metrics
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-125%20hrs%2035%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-126%20hrs%2015%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 1.5 MB Used in GitHub's Storage 
  > 
-> 🏆 15,506 Contributions in the Year 2026
+> 🏆 15,564 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 177 Public Repositories 
+> 📜 185 Public Repositories 
  > 
 > 🔑 5 Private Repositories 
  > 
@@ -427,25 +427,25 @@ Sunday                   821 commits         ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    4 hrs               ██████████░░░░░░░░░░░░░░░   39.27 % 
-Markdown                 2 hrs 44 mins       ███████░░░░░░░░░░░░░░░░░░   26.88 % 
-TypeScript               2 hrs 24 mins       ██████░░░░░░░░░░░░░░░░░░░   23.68 % 
-YAML                     35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.80 % 
-INI                      11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
+Other                    6 hrs 11 mins       ██████████████░░░░░░░░░░░   56.35 % 
+TypeScript               2 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   21.25 % 
+Markdown                 1 hr 50 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.78 % 
+YAML                     19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.02 % 
+INI                      11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
 
 🔥 Editors: 
-Antigravity Desktop      7 hrs 56 mins       ███████████████████░░░░░░   77.77 % 
-Antigravity IDE          2 hrs 16 mins       ██████░░░░░░░░░░░░░░░░░░░   22.23 % 
+Antigravity Desktop      9 hrs 9 mins        █████████████████████░░░░   83.33 % 
+Antigravity IDE          1 hr 50 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
 
 🐱‍💻 Projects: 
-WorkSphere               4 hrs 25 mins       ███████████░░░░░░░░░░░░░░   43.42 % 
-Unknown Project          3 hrs 4 mins        ████████░░░░░░░░░░░░░░░░░   30.14 % 
-frontend                 1 hr 17 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.71 % 
-Anki-Android             33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.54 % 
-sbi                      19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.11 % 
+Unknown Project          5 hrs 15 mins       ████████████░░░░░░░░░░░░░   47.88 % 
+WorkSphere               3 hrs 2 mins        ███████░░░░░░░░░░░░░░░░░░   27.60 % 
+frontend                 1 hr 17 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.79 % 
+Anki-Android             33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.14 % 
+sbi                      19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.88 % 
 
 💻 Operating System: 
-Windows                  10 hrs 12 mins      █████████████████████████   100.00 % 
+Windows                  11 hrs              █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -461,7 +461,7 @@ JavaScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 02/12/2026 15:32:41 UTC
+ Last Updated on 03/12/2026 20:03:33 UTC
 <!--END_SECTION:waka-->
 
 ---
