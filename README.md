@@ -392,7 +392,7 @@ const satyam: SoftwareEngineer = {
 
 > 📦 1.5 MB Used in GitHub's Storage 
  > 
-> 🏆 15,631 Contributions in the Year 2026
+> 🏆 15,640 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -427,24 +427,24 @@ Sunday                   821 commits         ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    5 hrs 6 mins        █████████████████░░░░░░░░   69.04 % 
-Markdown                 1 hr 40 mins        ██████░░░░░░░░░░░░░░░░░░░   22.64 % 
-TypeScript               19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.39 % 
-TeX                      17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
+Other                    3 hrs 2 mins        ██████████████░░░░░░░░░░░   57.08 % 
+Markdown                 1 hr 40 mins        ████████░░░░░░░░░░░░░░░░░   31.39 % 
+TypeScript               19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.09 % 
+TeX                      17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
 
 🔥 Editors: 
-Antigravity Desktop      6 hrs 28 mins       ██████████████████████░░░   87.44 % 
-Antigravity IDE          55 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.56 % 
+Antigravity Desktop      4 hrs 24 mins       █████████████████████░░░░   82.59 % 
+Antigravity IDE          55 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.41 % 
 
 🐱‍💻 Projects: 
-Unknown Project          4 hrs 10 mins       ██████████████░░░░░░░░░░░   56.39 % 
-WorkSphere               1 hr 11 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.04 % 
-sbi                      57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.01 % 
-frontend                 48 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.92 % 
-website                  16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.65 % 
+Unknown Project          2 hrs 12 mins       ██████████░░░░░░░░░░░░░░░   41.42 % 
+WorkSphere               1 hr 5 mins         █████░░░░░░░░░░░░░░░░░░░░   20.36 % 
+sbi                      57 mins             █████░░░░░░░░░░░░░░░░░░░░   18.03 % 
+frontend                 48 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
+website                  16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.05 % 
 
 💻 Operating System: 
-Windows                  7 hrs 23 mins       █████████████████████████   100.00 % 
+Windows                  5 hrs 20 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -460,7 +460,7 @@ JavaScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 10/12/2026 08:00:16 UTC
+ Last Updated on 11/12/2026 09:33:41 UTC
 <!--END_SECTION:waka-->
 
 ---
