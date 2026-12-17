@@ -386,13 +386,13 @@ const satyam: SoftwareEngineer = {
 ## <img src="public/assets/img2.png" width="22" height="22" align="center" /> WakaTime & Dev Metrics
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-128%20hrs%2033%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-130%20hrs%208%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 1.5 MB Used in GitHub's Storage 
  > 
-> 🏆 15,700 Contributions in the Year 2026
+> 🏆 15,702 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -427,24 +427,24 @@ Sunday                   821 commits         ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    2 hrs 5 mins        ███████████████░░░░░░░░░░   60.23 % 
-Markdown                 1 hr 23 mins        ██████████░░░░░░░░░░░░░░░   39.76 % 
+Other                    1 hr 49 mins        █████████████░░░░░░░░░░░░   50.10 % 
+Markdown                 1 hr 23 mins        █████████░░░░░░░░░░░░░░░░   37.95 % 
+TypeScript               26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.94 % 
 Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔥 Editors: 
-Antigravity Desktop      3 hrs 6 mins        ██████████████████████░░░   89.39 % 
-Antigravity IDE          22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
+Antigravity Desktop      3 hrs 13 mins       ██████████████████████░░░   88.43 % 
+Antigravity IDE          25 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.57 % 
 
 🐱‍💻 Projects: 
-Unknown Project          1 hr 13 mins        █████████░░░░░░░░░░░░░░░░   34.94 % 
-WorkSphere               1 hr 5 mins         ████████░░░░░░░░░░░░░░░░░   31.50 % 
-kivy                     29 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
-openvino.genai           24 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
-website                  16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
+WorkSphere               1 hr 32 mins        ██████████░░░░░░░░░░░░░░░   42.00 % 
+Unknown Project          1 hr 13 mins        ████████░░░░░░░░░░░░░░░░░   33.35 % 
+kivy                     29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.48 % 
+openvino.genai           24 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.16 % 
 
 💻 Operating System: 
-Windows                  3 hrs 29 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 39 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -460,7 +460,7 @@ JavaScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 08:58:40 UTC
+ Last Updated on 17/12/2026 00:40:27 UTC
 <!--END_SECTION:waka-->
 
 ---
